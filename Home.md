@@ -6,5 +6,5 @@ Welcome to the KazTagger wiki!
 
 # How to run
 * Open the root folder in Pycharm.
-* In segment.py change LM_CMD global variable at the top to path to SRILM ngram-count
+* In main/segment.py change LM_CMD global variable at the top to path to SRILM ngram-count
 * Run segment.py
